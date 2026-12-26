@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siddhant Nair — Systems, Networking & Embedded Engineer</title>
+    <meta name="description"
+        content="Portfolio of Siddhant Nair — B.Tech student at VIT building Linux C/C++ networking tools, ESP32 embedded systems, and autonomous robotics." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+                    },
+                    colors: {
+                        surface: '#0b0f17',
+                        card: '#111827',
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .bg-grid {
+            background-image: linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        html:not(.dark) .bg-grid {
+            background-image: linear-gradient(to right, rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-slate-50 text-slate-900 dark:bg-[#0b0f17] dark:text-slate-100 font-sans antialiased transition-colors duration-200 selection:bg-cyan-500/30">
+
+    <!-- Sticky Navbar -->
+    <header
+        class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-slate-50/80 dark:bg-[#0b0f17]/80 backdrop-blur-md">
+        <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+            <a href="#top"
+                class="font-mono text-sm font-semibold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                siddhant.nair
+            </a>
+
+            <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+                <a href="#projects" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#skills" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#education"
+                    class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Education</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <button id="themeToggle" type="button" aria-label="Toggle Light/Dark Mode"
+                    class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-200/60 dark:hover:bg-slate-800/70 text-slate-700 dark:text-slate-300 transition-colors">
+                    <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor"
+                        stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor"
+                        stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top" class="bg-grid">
+        <!-- Hero Section -->
+        <section class="max-w-5xl mx-auto px-5 pt-20 pb-16 sm:pt-28 sm:pb-20">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-mono text-xs mb-6">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                Open to Internships · Networking, Embedded &amp; Systems
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                Siddhant Nair
+            </h1>
+            <p class="mt-3 text-lg sm:text-xl font-medium text-cyan-700 dark:text-cyan-400 font-mono">
+                Systems, Networking &amp; Embedded Engineer &nbsp;|&nbsp; B.Tech @ VIT
+            </p>
+            <p class="mt-5 max-w-2xl text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
+                Building Linux C/C++ networking tools, ESP32 edge firmware, and autonomous robotics systems. Focused on
+                packet-level performance, real-time telemetry, and hands-on hardware prototyping.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+                <a href="#projects"
+                    class="px-5 py-2.5 rounded-lg bg-slate-900 text-white dark:bg-cyan-500 dark:text-slate-950 font-semibold text-sm hover:opacity-90 transition">
+                    View Projects
+                </a>
+                <a href="https://github.com/sid1105-max" target="_blank" rel="noopener noreferrer"
+                    class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-cyan-500 text-sm font-medium transition">
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/siddhant-nair-3bb990309/" target="_blank" rel="noopener noreferrer"
+                    class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-cyan-500 text-sm font-medium transition">
+                    LinkedIn
+                </a>
+                <button id="copyEmailBtn" type="button" data-email="your.email@example.com"
+                    class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-emerald-500 text-sm font-mono font-medium transition">
+                    Copy Email
+                </button>
+            </div>
+
+            <!-- Compact Stats Bar -->
+            <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div
+                    class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <div class="font-mono text-xl font-bold text-slate-900 dark:text-white">91k+</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Domains Blocked (NetPulse)</div>
+                </div>
+                <div
+                    class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <div class="font-mono text-xl font-bold text-slate-900 dark:text-white">9.14</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">CGPA · VIT Vellore</div>
+                </div>
+                <div
+                    class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <div class="font-mono text-xl font-bold text-slate-900 dark:text-white">L2 / L3</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Software Router (Mini-EOS)</div>
+                </div>
+                <div
+                    class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <div class="font-mono text-xl font-bold text-slate-900 dark:text-white">Head of Finance</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Team Rotor FPV</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects"
+            class="max-w-5xl mx-auto px-5 py-16 border-t border-slate-200/80 dark:border-slate-800/80">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <p class="font-mono text-xs uppercase tracking-widest text-cyan-600 dark:text-cyan-400">Selected
+                        Work</p>
+                    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Featured Projects</h2>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap gap-2" id="filterTabs">
+                    <button data-filter="all"
+                        class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-900 text-white dark:bg-cyan-500 dark:text-slate-950 transition">All</button>
+                    <button data-filter="networking"
+                        class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono font-medium border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-cyan-500 transition">Networking</button>
+                    <button data-filter="embedded"
+                        class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono font-medium border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-cyan-500 transition">Embedded</button>
+                    <button data-filter="robotics"
+                        class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono font-medium border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-cyan-500 transition">Robotics
+                        &amp; Sim</button>
+                </div>
+            </div>
+
+            <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Rendered by JS -->
+            </div>
+        </section>
+
+        <!-- Skills Matrix -->
+        <section id="skills" class="max-w-5xl mx-auto px-5 py-16 border-t border-slate-200/80 dark:border-slate-800/80">
+            <p class="font-mono text-xs uppercase tracking-widest text-cyan-600 dark:text-cyan-400">Toolkit</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1 mb-8">Technical Skills</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div
+                    class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <h3 class="font-mono text-sm font-semibold text-cyan-700 dark:text-cyan-400 mb-4">Networking &amp;
+                        Systems</h3>
+                    <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                        <li>C / C++</li>
+                        <li>Linux / WSL Ubuntu</li>
+                        <li>TCP/IP, UDP &amp; DNS</li>
+                        <li>L2/L3 Switching &amp; Routing</li>
+                        <li>Git &amp; Makefile Workflows</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <h3 class="font-mono text-sm font-semibold text-emerald-700 dark:text-emerald-400 mb-4">Embedded
+                        &amp; Hardware</h3>
+                    <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                        <li>Embedded C &amp; ESP32</li>
+                        <li>STM32CubeIDE &amp; Raspberry Pi 5</li>
+                        <li>KiCad 9 PCB Design</li>
+                        <li>MPU-6050 (I2C) &amp; INMP441 (I2S)</li>
+                        <li>Pixhawk 6X, Betaflight &amp; ArduPilot</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60">
+                    <h3 class="font-mono text-sm font-semibold text-indigo-700 dark:text-indigo-400 mb-4">Simulation
+                        &amp; Data</h3>
+                    <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                        <li>Python &amp; Data Science</li>
+                        <li>MATLAB &amp; Simulink</li>
+                        <li>ROS 2 Jazzy &amp; Gazebo Harmonic</li>
+                        <li>Cadence Virtuoso (gpdk090)</li>
+                        <li>CST Studio Suite, AWR &amp; AWS</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Leadership -->
+        <section id="education"
+            class="max-w-5xl mx-auto px-5 py-16 border-t border-slate-200/80 dark:border-slate-800/80">
+            <p class="font-mono text-xs uppercase tracking-widest text-cyan-600 dark:text-cyan-400">Background</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1 mb-8">Education &amp; Leadership</h2>
+
+            <div class="space-y-6 border-l-2 border-slate-200 dark:border-slate-800 pl-6">
+                <div class="relative">
+                    <span
+                        class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-cyan-500 ring-4 ring-slate-50 dark:ring-[#0b0f17]"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between">
+                        <h3 class="text-lg font-semibold">Vellore Institute of Technology (VIT), Vellore</h3>
+                        <span class="font-mono text-xs text-slate-500 dark:text-slate-400">CGPA: 9.14</span>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
+                        Bachelor of Technology (B.Tech) · 3rd Year
+                    </p>
+                </div>
+
+                <div class="relative">
+                    <span
+                        class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-emerald-500 ring-4 ring-slate-50 dark:ring-[#0b0f17]"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between">
+                        <h3 class="text-lg font-semibold">Team Rotor FPV — VIT</h3>
+                        <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Head of Finance &amp;
+                            Organizer</span>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
+                        Co-organized a 3-day hands-on Quadcopter Workshop during VIT Gravitas (assembly, configuration,
+                        and flight testing) and participated in the SAEISS Autonomous Drone Development Challenge
+                        Workshop.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-[#0b0f17]">
+        <div
+            class="max-w-5xl mx-auto px-5 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+            <div>© 2026 Siddhant Nair · Vellore, Tamil Nadu, India</div>
+            <div class="flex items-center gap-5 font-mono text-xs">
+                <a href="https://github.com/sid1105-max" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-cyan-500 transition">GitHub</a>
+                <a href="https://www.linkedin.com/in/siddhant-nair-3bb990309/" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-cyan-500 transition">LinkedIn</a>
+                <a href="#top" class="hover:text-cyan-500 transition">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div id="projectModal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+        <div
+            class="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xl">
+            <div class="flex items-start justify-between gap-4">
+                <div>
+                    <span id="modalCategory"
+                        class="font-mono text-xs uppercase tracking-wider text-cyan-600 dark:text-cyan-400"></span>
+                    <h3 id="modalTitle" class="text-xl font-bold mt-1 text-slate-900 dark:text-white"></h3>
+                </div>
+                <button id="closeModal"
+                    class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition">✕</button>
+            </div>
+            <p id="modalDesc" class="mt-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+            <div class="mt-5">
+                <h4
+                    class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                    Architecture Highlights</h4>
+                <ul id="modalHighlights"
+                    class="space-y-1.5 text-sm text-slate-700 dark:text-slate-300 list-disc list-inside"></ul>
+            </div>
+            <div id="modalTags" class="mt-5 flex flex-wrap gap-2"></div>
+            <div class="mt-6 flex justify-end gap-3">
+                <button id="closeModalBtn"
+                    class="px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition">Close</button>
+                <a id="modalLink" href="https://github.com/sid1105-max" target="_blank" rel="noopener noreferrer"
+                    class="px-4 py-2 rounded-lg bg-slate-900 text-white dark:bg-cyan-500 dark:text-slate-950 text-xs font-semibold hover:opacity-90 transition">
+                    View on GitHub →
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast"
+        class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-lg bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950 text-xs font-mono font-medium shadow-lg">
+        Email copied to clipboard!
+    </div>
+
+    <script>
+        const projects = [
+            {
+                title: "NetPulse — DNS Ad-Blocker & Latency Profiler",
+                category: "networking",
+                label: "Networking",
+                summary: "Local C++ UDP DNS server (port 5353, forwarding to 1.1.1.1) on WSL Ubuntu with ~91,977 blocked domains, NXDOMAIN filtering, and a live web latency dashboard.",
+                highlights: [
+                    "Parsed raw DNS queries over UDP port 5353 and forwarded allowed lookups to 1.1.1.1.",
+                    "Loaded ~91,977 ad/tracker domains from blocklist.txt with instant NXDOMAIN responses.",
+                    "Built a live web dashboard on localhost:8080 for real-time latency profiling."
+                ],
+                tags: ["C++", "UDP/DNS", "Linux/WSL", "Web Dashboard"],
+                link: "https://github.com/sid1105-max"
+            },
+            {
+                title: "Mini-EOS — Linux L2/L3 Software Router",
+                category: "networking",
+                label: "Networking",
+                summary: "Modular C/C++ network operating system project on WSL Ubuntu featuring virtual network topology setup and packet-level L2/L3 switching and routing architecture.",
+                highlights: [
+                    "Designed modular L2 switching and L3 routing layers in C/C++.",
+                    "Built and tested against virtual network topologies inside WSL Ubuntu.",
+                    "Organized with a clean local Git and Makefile build workflow."
+                ],
+                tags: ["C/C++", "L2/L3 Routing", "Linux", "AF_PACKET"],
+                link: "https://github.com/sid1105-max"
+            },
+            {
+                title: "ESP32 Smart Neckband & TinyML HAR",
+                category: "embedded",
+                label: "Embedded",
+                summary: "Integrated ESP32 firmware sampling an MPU-6050 IMU (100 Hz), INMP441 I2S microphone (16 kHz), and capacitive touch into rolling buffers with serial telemetry, plus a TinyML HAR prototype.",
+                highlights: [
+                    "Interfaced MPU-6050 over I2C, INMP441 over I2S, and capacitive touch on ESP32.",
+                    "Buffered real-time sensor streams with structured serial telemetry.",
+                    "Paired a TinyML Human Activity Recognition prototype with an OLED display and pyserial dashboard."
+                ],
+                tags: ["ESP32", "Embedded C", "I2S / I2C", "TinyML"],
+                link: "https://github.com/sid1105-max"
+            },
+            {
+                title: "Warehouse AMR & Autonomous UAVs",
+                category: "robotics",
+                label: "Robotics & Sim",
+                summary: "ROS 2 Jazzy and Gazebo Harmonic warehouse autonomous mobile robot simulation with LiDAR mapping and camera integration, alongside autonomous UAV builds with Team Rotor FPV.",
+                highlights: [
+                    "Simulated LiDAR mapping and camera integration in ROS 2 Jazzy + Gazebo Harmonic.",
+                    "Built and configured FPV drones with Betaflight, ArduPilot, and Pixhawk 6X.",
+                    "Co-organized Team Rotor FPV workshops and SAEISS challenge work."
+                ],
+                tags: ["ROS 2 Jazzy", "Gazebo Harmonic", "LiDAR", "Pixhawk 6X"],
+                link: "https://github.com/sid1105-max"
+            },
+            {
+                title: "Dual-ESP32 MPPT Solar Tracker",
+                category: "embedded",
+                label: "Embedded",
+                summary: "Authored firmware chapter implementing LDR sensing, servo control, ESP-NOW inter-MCU communication, and MPPT algorithms for solar tracking efficiency.",
+                highlights: [
+                    "Implemented LDR light sensing and closed-loop servo tracking.",
+                    "Configured low-latency ESP-NOW inter-MCU communication between dual ESP32 boards.",
+                    "Integrated MPPT algorithms for energy-harvesting optimization."
+                ],
+                tags: ["ESP32", "ESP-NOW", "Control Systems", "Embedded C"],
+                link: "https://github.com/sid1105-max"
+            },
+            {
+                title: "Digital Comm Simulation & Hardware Design",
+                category: "robotics",
+                label: "Robotics & Sim",
+                summary: "MATLAB & Simulink audio frame transmission study (BER, bandwidth, SQNR across SNR), plus a 10T SRAM cell in Cadence Virtuoso (gpdk090) and patch antenna in CST Studio Suite.",
+                highlights: [
+                    "Evaluated BER, bandwidth, and SQNR across varying SNR conditions in MATLAB/Simulink.",
+                    "Designed and simulated a 10T SRAM cell and CMOS logic in Cadence Virtuoso (gpdk090).",
+                    "Simulated an inset-fed microstrip patch antenna in CST Studio Suite."
+                ],
+                tags: ["MATLAB/Simulink", "Cadence Virtuoso", "CST Studio", "KiCad 9"],
+                link: "https://github.com/sid1105-max"
+            }
+        ];
+
+        const grid = document.getElementById('projectsGrid');
+        const modal = document.getElementById('projectModal');
+
+        function renderProjects(filter = 'all') {
+            const list = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+            grid.innerHTML = list.map((p, idx) => `
+        <article class="group flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60 hover:border-cyan-500/60 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-[11px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-cyan-700 dark:text-cyan-400">${p.label}</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">${p.title}</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${p.summary}</p>
+          </div>
+          <div class="mt-5">
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              ${p.tags.map(t => `<span class="font-mono text-[11px] px-2 py-0.5 rounded border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300">${t}</span>`).join('')}
+            </div>
+            <button onclick="openModal(${projects.indexOf(p)})" class="font-mono text-xs font-semibold text-cyan-700 dark:text-cyan-400 hover:underline">
+              View Details →
+            </button>
+          </div>
+        </article>
+      `).join('');
+        }
+
+        function openModal(index) {
+            const p = projects[index];
+            document.getElementById('modalCategory').textContent = p.label;
+            document.getElementById('modalTitle').textContent = p.title;
+            document.getElementById('modalDesc').textContent = p.summary;
+            document.getElementById('modalHighlights').innerHTML = p.highlights.map(h => `<li>${h}</li>`).join('');
+            document.getElementById('modalTags').innerHTML = p.tags.map(t => `<span class="font-mono text-[11px] px-2 py-0.5 rounded border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300">${t}</span>`).join('');
+            document.getElementById('modalLink').href = p.link;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('closeModal').addEventListener('click', closeModal);
+        document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {if (e.target === modal) closeModal();});
+
+        // Filter tabs
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-mono font-medium border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-cyan-500 transition';
+                });
+                btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-900 text-white dark:bg-cyan-500 dark:text-slate-950 transition';
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        // Dark/Light Toggle
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+        });
+
+        // Copy Email Toast
+        document.getElementById('copyEmailBtn').addEventListener('click', async (e) => {
+            const email = e.currentTarget.dataset.email;
+            try {
+                await navigator.clipboard.writeText(email);
+            } catch { }
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 2200);
+        });
+
+        renderProjects();
+    </script>
+</body>
+
+</html>
